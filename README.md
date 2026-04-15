@@ -63,6 +63,8 @@ npm test
 The system includes dynamic pickup/drop-off during movement, improving realism beyond basic requirements.
 The implementation prioritizes clarity, correctness, and maintainability.
 
+```
+
 👨‍💻 Author
 Lance Rhenier Ancheta
 Portfolio: https://otakucoderx.tech
