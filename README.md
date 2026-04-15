@@ -52,6 +52,8 @@ To run tests:
 ```bash
 npm install
 npm test
+
+
 📊 Completed Levels
 ✅ Level 1: Basic elevator and person classes
 ✅ Level 2: Movement and testing
